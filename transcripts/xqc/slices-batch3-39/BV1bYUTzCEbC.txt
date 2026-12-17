@@ -1,0 +1,10 @@
+[   0.00 →    1.52] But you have to swarm it harder.
+[   1.88 →    3.24] Oh, whoa, whoa, whoa, whoa.
+[   3.32 →    4.84] Five minutes later.
+[   5.08 →    8.96] So I think, you know, slow down on the agents cut by half.
+[   9.16 →   12.20] Yeah, too many agents, too many agents working cut by half.
+[  12.20 →   18.00] And OK, it seems like this PC at 30 agents is that it's too much networking.
+[  18.36 →   23.16] Now, it seems like it's overloading my PC at 30.
+[  23.44 →   26.16] So I'm thinking we cap it up at 20.
+[  27.96 →   29.28] Yeah, I need to get a server.
+[  30.00 →   31.20] And the guys server.

@@ -1,0 +1,12 @@
+[   0.00 →    5.00] Podex, GPT, you will now be recording my voice
+[   5.00 →    7.58] with this prompt, right, the dictation, right?
+[   7.58 →    8.74] And when I let go of the pedal,
+[   8.74 →   10.58] when I depress the pedal, right,
+[  10.58 →   12.38] it stops recording, correct?
+[  12.38 →   15.26] Also, you need to make a swarm this set.
+[  15.26 →   17.34] If you need to work with a 27 agent set,
+[  17.34 →   18.90] if you need to work with an opus,
+[  18.90 →   21.34] with Claude, I don't care who you have to work with it.
+[  21.34 →   24.22] Whatever you're gonna do, make your work,
+[  24.22 →   29.06] swarm it, Zurgit, mass, distributed,
+[  29.06 →   30.82] it has to just work.

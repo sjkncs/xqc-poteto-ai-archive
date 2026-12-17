@@ -1,0 +1,23 @@
+[  0.00 →   5.80] Now, I'm a little bit impression that, like, I'm getting better, I think, at, well, not
+[  5.80 →   6.80] better anything.
+[  6.80 →  11.00] I think I'm plugging more stuff into what I'm doing, like, kind of assembling and the
+[ 11.00 →  16.08] Avengers of, like, like the functionalities that I want, right?
+[ 16.08 →  22.92] But it seems like I'm not putting them together correctly or, like, please, there's something
+[ 22.92 →  23.92] wrong here, right?
+[ 23.92 →  29.48] What do you think is the most garbage that's happening and how do we fix it?
+[ 29.48 →  37.56] Um, I think you probably need to give extra more references, so you can tell it to search
+[ 37.56 →  43.08] for, like, I think you already searched for Resident Evil 7, um, but if there's any other,
+[ 43.08 →  48.24] like, visuals you like, you can tell it to try to replicate it exactly, and then it will
+[ 48.24 →  49.24] do that.
+[ 49.24 →  50.24] Okay.
+[ 50.24 →  51.24] So, so I just, okay.
+[ 51.24 →  55.04] So the more images you have, and then another thing you can try is you can tell it, like,
+[ 55.04 →  60.00] okay, I don't know the terminology for graphics, tell me, and then it will tell you what they
+[ 60.00 →  61.00] mean.
+[ 61.00 →  63.04] Um, what do you think about the people that are, like, posting some stuff that are made
+[ 63.04 →  69.88] with Astra, um, on X, are those, like, legitimate, like, are those, like, actually good and all
+[ 69.88 →  70.88] that?
+[ 70.88 →  73.20] Um, yeah, I think it's definitely possible.
+[ 73.20 →  78.16] I think it's just you got to provide it more references, reference images you like, and
+[ 78.16 →  82.80] you can try the persistent mode as well and tell it to, you know, don't stop until the graphics
+[ 82.80 →  85.40] look exactly the same quality as this one.

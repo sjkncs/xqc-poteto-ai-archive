@@ -1,0 +1,11 @@
+[   0.00 →    2.80] Dude, I'm testing out that if the AI can do mo-cap with no mo-cap.
+[   2.80 →    6.80] With a big enough catalog of somebody's actions, can it cook something?
+[   6.80 →    8.00] This is walking!
+[  10.16 →   10.80] Hey, what is this?
+[  14.32 →   14.80] That!
+[  16.32 →   17.52] Now, is this slashing?
+[  19.52 →   21.76] No. This is world-winding.
+[  25.36 →   26.64] I'll have to do to do this.
+[  26.64 →   29.92] Look, that is all my animations looking!
+[  32.80 →   33.84] It's a little bit janky, but...
+[  39.52 →   41.76] Holy shit, that's such a sick!

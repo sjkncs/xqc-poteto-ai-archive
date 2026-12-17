@@ -1,0 +1,26 @@
+[  0.00 →   2.00] I'll now work on that.
+[  2.70 →   4.70] Swarm all of it.
+[  4.70 →   6.70] And use
+[  6.70 →  10.70] Screen Space Reflections
+[ 10.70 →  14.70] Shadow Maps, Virtual Shadow Maps
+[ 14.70 →  18.20] Voxel GI Global Illumination
+[ 18.20 →  22.20] Baked GI
+[ 22.20 →  24.20] Color Grading
+[ 24.20 →  26.20] Chromatic Aberration
+[ 26.20 →  30.70] Skeletal Animation Control Rig Full Body IK
+[ 31.70 →  35.00] With blend spaces, state machines,
+[ 35.00 →  38.50] Motion Warping, Strand Hair
+[ 38.50 →  42.10] With some Particle System, GPU Particles,
+[ 42.10 →  45.20] Soft Particles, Fracture Soft Body
+[ 45.20 →  48.60] With Haptics, Rumble, Hit Stop,
+[ 48.60 →  51.30] Screen Shake, Coyote Time,
+[ 51.30 →  54.00] Anticipation, Spatial Audio,
+[ 54.00 →  57.20] Occlusion Abstruption, Reverb, Zones,
+[ 57.20 →  61.70] Convolution, Reverb, World Particle System,
+[ 61.70 →  66.20] Composition, Frame Budget, GPU Profiling,
+[ 66.20 →  69.60] Bindless, Rendering, Memory Streaming
+[ 69.60 →  71.30] All of that
+[ 71.30 →  74.40] Super Swarmed, Multiple Agents
+[ 74.40 →  75.40] Fuck it!
+[ 75.40 →  76.40] Fuck it!
+[ 76.40 →  77.40] Send it!

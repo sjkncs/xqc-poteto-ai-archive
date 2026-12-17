@@ -1,0 +1,161 @@
+[   0.00 →    0.80] Mr. Proctor
+[   1.70 →    2.20] What's up?
+[   2.90 →    3.90] I got your uh
+[   3.90 →    5.40] Oh it's a mocap shit? Thank you
+[   5.90 →    7.00] Yeah we get cooking nice
+[   7.00 →    9.20] Hey, you give me a mocap
+[   9.20 →   10.30] Umm
+[  10.70 →   12.00] Suit with some tape
+[  12.00 →   12.70] Some thing
+[  12.70 →   14.10] Maybe we could, maybe we could hide mocap
+[  14.10 →   15.30] And maybe we could get a better result with it
+[  15.30 →   15.80] What?
+[  15.80 →   17.70] 27 agent like that, that's crazy
+[  17.70 →   19.10] All up Jack, I think we're gonna crash
+[  19.10 →   20.20] Hopefully as soon as we crash
+[  20.20 →   22.00] Cause that's a fucking of agents and not gonna lie
+[  22.00 →   22.80] Look at Jack
+[  22.80 →   23.80] I wanted to try it
+[  23.80 →   25.40] Something super simple
+[  25.40 →   27.00] No, quiz and again, exit
+[  27.00 →   29.10] Just ping pong game
+[  29.10 →   29.80] That's it
+[  29.80 →   31.10] Just ping pong
+[  31.10 →   32.40] Ping pong game
+[  32.40 →   33.40] Nothing crazy
+[  33.40 →   35.60] Good visuals, right?
+[  35.60 →   37.30] I wanna cease yet
+[  37.30 →   39.00] Like the volleyball style
+[  39.00 →   41.50] But with better visuals
+[  41.50 →   42.70] Let's open up a new project
+[  42.70 →   45.20] We'll call this a pong master
+[  45.20 →   50.20] I want to make a Unreal Engine 5 game
+[  50.20 →   52.30] It's a ping pong game
+[  52.30 →   58.00] I want you to model a room and a ping pong table
+[  58.00 →   62.00] With references I will put into this
+[  62.00 →   66.00] God let loop, swarm, cook
+[  66.00 →   69.50] Until it's as close as possible
+[  69.50 →   71.50] As the reference model
+[  71.50 →   73.60] But made in Blender
+[  73.60 →   75.60] Jack, do you want it to be first person?
+[  75.60 →   77.40] I don't think so
+[  77.40 →   78.20] I think they'd be boring
+[  78.20 →   79.40] I think third person better
+[  79.40 →   80.70] So give you some crazy shit
+[  80.70 →   82.70] Jack, I like this table
+[  82.70 →   83.70] I think there's better, okay yeah yeah
+[  83.70 →   85.20] I mean there's better ones, yeah
+[  85.20 →   86.70] Just link the video, okay
+[  86.70 →   90.70] This table's on
+[  90.70 →   92.60] Make it like a hyper realistic
+[  92.60 →   94.40] Like we want something that looks like real life
+[  94.40 →   96.20] Maybe we change the style on it
+[  96.20 →   97.20] Whatever, just send it
+[  97.20 →   99.40] Yeah, and make sure to swarm all of it
+[  99.40 →  100.90] Make sure it's super swarmed
+[ 100.90 →  102.60] Just swarm as it says most important style
+[ 102.60 →  104.20] I need to learn more styles though
+[ 104.20 →  105.70] I want this to be
+[ 105.70 →  108.20] Almost like a Mario striker
+[ 108.20 →  111.00] Third person ping pong game
+[ 111.00 →  113.00] That has abilities
+[ 113.00 →  114.00] And a little bit almost like
+[ 114.00 →  115.80] Almost anime-like
+[ 115.80 →  117.20] Kind of motions
+[ 117.20 →  118.60] But I have to make the game dynamic
+[ 118.60 →  120.50] Let's say the ball is way far away
+[ 120.50 →  123.80] I want the guy to do like a cartwheel to the side
+[ 123.80 →  125.10] And then hit the ball
+[ 125.10 →  127.50] I want some big smashes
+[ 127.50 →  129.50] Some cuts, some slices
+[ 129.50 →  132.00] Just remove the logos and change the gender colors
+[ 132.00 →  133.40] Red, red and black
+[ 133.40 →  134.30] Red and black
+[ 134.30 →  135.10] And swarm it
+[ 135.10 →  138.40] We're currently cooking five fucking pomps at once
+[ 138.40 →  139.80] All of them swarmed
+[ 139.80 →  142.00] And it hasn't done shit
+[ 142.00 →  143.70] The music prompt is
+[ 143.70 →  144.50] Yeah, it's on me
+[ 144.90 →  145.90] I'm self-funding it
+[ 145.90 →  146.50] It's above them
+[ 146.50 →  148.20] Holy shit
+[ 148.70 →  150.20] Hello
+[ 150.20 →  151.90] That looks fucking insane, what?
+[ 151.90 →  156.30] Chat, I think references is the next step in the learning
+[ 156.30 →  160.30] I think that reference models are going to fucking cook this shit to a crisp
+[ 160.30 →  162.40] Let's go with maybe some rackets
+[ 162.40 →  163.40] I like this one
+[ 163.40 →  169.80] In another chat, I want you to work on the tennis paddles themselves
+[ 169.80 →  171.30] One red, one blue
+[ 171.30 →  176.20] Also, make a nice, hyper-realistic, ping-pong ball
+[ 176.20 →  178.30] And then also in another chat
+[ 178.30 →  181.90] Start working on some dynamic audios
+[ 181.90 →  185.10] That are full of punch in 11 labs
+[ 185.10 →  186.10] Okay
+[ 188.10 →  189.80] It's not bad
+[ 189.80 →  193.30] I mean, that's really high quality
+[ 193.30 →  194.90] That I mean, it's insane, what?
+[ 198.40 →  200.50] I don't know what's up with the bullshit on the right
+[ 200.50 →  201.50] But I mean
+[ 204.10 →  205.30] I mean, this looks good
+[ 208.90 →  210.50] I mean, this looks good
+[ 212.70 →  214.30] This looks insane
+[ 221.10 →  221.70] Okay
+[ 227.30 →  227.90] Okay
+[ 228.70 →  229.40] Okay
+[ 231.50 →  232.50] Needs input
+[ 233.50 →  235.30] That's ball reference, sure
+[ 236.30 →  238.50] Ping-pong ball
+[ 244.10 →  246.90] Why the orange chat? I think I'm orange
+[ 253.70 →  254.70] Maybe both?
+[ 260.50 →  261.50] Okay
+[ 270.50 →  272.10] Here's a bunch of them
+[ 273.50 →  274.70] I can't copy paste it
+[ 274.70 →  276.70] It won't be copy paste it
+[ 276.70 →  278.30] Okay, this is a lot of chats
+[ 278.30 →  283.70] But I think I just generated like 400 gesars shit in the last video
+[ 283.70 →  285.50] Okay, we need to roll games
+[ 285.50 →  287.10] Call of Duty is huge, right?
+[ 287.10 →  289.10] I just press like three terabytes
+[ 289.10 →  291.10] Yeah, three and a gig now of a free space
+[ 291.10 →  292.90] Okay, some effects, I mean, I don't like those
+[ 292.90 →  294.90] But this is awful
+[ 294.90 →  297.10] That's god awful
+[ 297.10 →  298.30] Yeah, this is garbage
+[ 298.30 →  300.90] Chat, do I interrupt and say that the models are shit?
+[ 300.90 →  302.90] Chat, any prop masters?
+[ 302.90 →  306.50] What makes all my dudes always so...
+[ 306.50 →  308.50] Here's a blob for your leg
+[ 308.50 →  310.50] Here's a blob for your feet
+[ 310.50 →  312.50] Here's a blob for your head
+[ 312.50 →  314.50] Here's a blob for your shoulder
+[ 314.50 →  316.10] What is this shit?
+[ 316.10 →  317.10] The models are shit
+[ 317.10 →  322.10] Let's redo the athletes in Blender fully made hyper realistic
+[ 322.10 →  325.10] Off of the references that I'm going to give you
+[ 325.10 →  326.10] Use my photos
+[ 326.10 →  330.10] I will actually model myself to be the athlete
+[ 330.10 →  334.10] Okay, I will send you a video of a human, which is me
+[ 334.10 →  338.10] And I want you to look at me and to put me into the game
+[ 338.10 →  340.10] Hyper realistic and swarm on it
+[ 340.10 →  342.10] It's a dark recording
+[ 342.10 →  344.10] It's better
+[ 347.10 →  349.10] ...
+[ 349.10 →  351.10] ...
+[ 351.10 →  353.10] Here's a blob that I have
+[ 353.10 →  356.10] ...
+[ 356.10 →  359.10] ...
+[ 359.10 →  362.10] ...
+[ 362.10 →  364.10] ...
+[ 364.10 →  366.10] ...
+[ 366.10 →  367.10] ...
+[ 367.10 →  370.10] ...
+[ 370.10 →  372.10] ...
+[ 372.10 →  375.10] ...
+[ 375.10 →  384.70] Okay, so my computer is, I can literally hear it scream by the way.
+[ 384.70 →  387.50] I think I'm going to start giving it less prompts.
+[ 387.50 →  391.26] It's cooking like five years if that's at 10 time, the PC is screaming.
+[ 391.26 →  397.02] Make it in meshy as well, and let's compare the two models, the one from meshy and the
+[ 397.02 →  399.54] one from the blender ones that I told you to do already.
+[ 399.54 →  401.94] Swam both, cook that, compare it.

@@ -1,0 +1,462 @@
+[   0.00 →    2.00] Mr. Proctor
+[   2.00 →    3.00] What's up?
+[   3.00 →    4.00] I got your uh
+[   4.00 →    6.00] It's a mocap shit. Thank you
+[   6.00 →    8.00] You have to get cooking nice
+[   8.00 →   10.00] You give me a mocap
+[  10.00 →   11.00] Um
+[  11.00 →   12.00] Suit with some tape
+[  12.00 →   13.00] Some thing
+[  13.00 →   14.00] Maybe we could hard mocap
+[  14.00 →   16.00] Maybe we could get a bit of a result of it
+[  16.00 →   17.00] 27 agent like this
+[  17.00 →   18.00] That's crazy
+[  18.00 →   19.00] All up Jack, I think we're gonna crash
+[  19.00 →   20.00] Hopefully as soon as we crash
+[  20.00 →   22.00] Cause that's a fucking of agents among the line
+[  22.00 →   23.00] Look at Jack
+[  23.00 →   24.00] I wanted to try
+[  24.00 →   26.00] Something super simple
+[  26.00 →   27.00] No quiz and we can't exit
+[  27.00 →   29.00] Just ping pong game
+[  29.00 →   30.00] That's it
+[  30.00 →   31.00] Just ping pong
+[  31.00 →   32.00] Ping pong game
+[  32.00 →   33.00] Nothing crazy
+[  33.00 →   35.00] Good visuals, right?
+[  35.00 →   37.00] I want to see, yeah
+[  37.00 →   39.00] Like the volleyball style
+[  39.00 →   41.00] But with better visuals
+[  41.00 →   43.00] Let's open up a new project
+[  43.00 →   45.00] We'll call this a pong master
+[  45.00 →   47.00] I want to make a
+[  47.00 →   49.00] Unreal Engine 5 game
+[  49.00 →   51.00] It's a ping pong game
+[  51.00 →   54.00] I want you to model a
+[  54.00 →   57.00] room and a ping pong table
+[  57.00 →   59.00] With references
+[  59.00 →   61.00] I will put into this
+[  61.00 →   63.00] Gauntlet Loop
+[  63.00 →   65.00] Swarm Cook
+[  65.00 →   69.00] Until it's as close as possible
+[  69.00 →   71.00] As the reference model
+[  71.00 →   73.00] But made in Blender
+[  73.00 →   75.00] Jack, do we want it to be first person?
+[  75.00 →   77.00] I don't think so
+[  77.00 →   78.00] I think they'd be boring
+[  78.00 →   79.00] I think third person better
+[  79.00 →   80.00] So give you some crazy shit
+[  80.00 →   82.00] Jack, I like this table
+[  82.00 →   83.00] I think there's better
+[  83.00 →   84.00] Okay, I mean there's better ones
+[  84.00 →   86.00] Just link the video
+[  86.00 →   88.00] Okay
+[  88.00 →   90.00] It's the most fun
+[  90.00 →   92.00] Make it like a hyper realistic
+[  92.00 →   94.00] Like we want something that looks almost like real life
+[  94.00 →   96.00] Maybe we change the style on it
+[  96.00 →   97.00] Whatever, just send it
+[  97.00 →   99.00] Yeah, and make sure to swarm all of it
+[  99.00 →  101.00] Make sure it's super swarmed
+[ 101.00 →  103.00] Just swarm as it shows most important style
+[ 103.00 →  104.00] I need to learn more styles though
+[ 104.00 →  106.00] I want this to be
+[ 106.00 →  108.00] Almost like a Mario Striker
+[ 108.00 →  110.00] Third person
+[ 110.00 →  111.00] Ping pong game
+[ 111.00 →  113.00] That has abilities
+[ 113.00 →  115.00] And almost anime-like
+[ 115.00 →  117.00] Kind of motions
+[ 117.00 →  119.00] But I have to make the game dynamic
+[ 119.00 →  121.00] Let's say the ball is way far away
+[ 121.00 →  123.00] I want the guy to do a cart wheel to the side
+[ 123.00 →  125.00] And then hit the ball
+[ 125.00 →  127.00] I want some big smashes
+[ 127.00 →  129.00] Some cuts, some slices
+[ 129.00 →  131.00] Just remove the logos and change the color
+[ 131.00 →  133.00] Red and black
+[ 133.00 →  134.00] Red and black
+[ 134.00 →  135.00] And swarm it
+[ 135.00 →  137.00] We're currently cooking five fucking prompts
+[ 137.00 →  138.00] At once
+[ 138.00 →  140.00] All of them swarmed
+[ 140.00 →  142.00] And it hasn't done shit
+[ 142.00 →  143.00] The music prompt
+[ 143.00 →  145.00] Yeah, it's on me
+[ 145.00 →  147.00] I'm self-funding it
+[ 147.00 →  149.00] Holy shit
+[ 149.00 →  150.00] Hello?
+[ 150.00 →  152.00] That looks fucking insane, what?
+[ 152.00 →  155.00] I think references is the next step
+[ 155.00 →  156.00] In the learning
+[ 156.00 →  158.00] I think that reference models
+[ 158.00 →  160.00] Are going to fucking cook this shit to a crisp
+[ 160.00 →  162.00] Let's go with maybe some rackets
+[ 162.00 →  163.00] I like this one
+[ 163.00 →  164.00] In another chat
+[ 164.00 →  166.00] I want you to work on
+[ 166.00 →  168.00] The tennis
+[ 168.00 →  170.00] Paddles themselves
+[ 170.00 →  171.00] One red, one blue
+[ 171.00 →  174.00] Also make a nice hyper-realistic
+[ 174.00 →  176.00] Ping pong ball
+[ 176.00 →  178.00] And then also in another chat
+[ 178.00 →  180.00] Start working on some dynamic
+[ 180.00 →  183.00] Audios that are full of punch
+[ 183.00 →  186.00] In 11 labs, okay?
+[ 186.00 →  189.00] It's not bad
+[ 189.00 →  191.00] I mean that's really high quality
+[ 191.00 →  195.00] That I mean it's insane, what?
+[ 195.00 →  200.00] I don't know what's up with the bullshit on the right
+[ 200.00 →  202.00] But I mean
+[ 202.00 →  205.00] I mean, this looks good
+[ 205.00 →  210.00] I mean, this looks good
+[ 210.00 →  214.00] This looks insane
+[ 214.00 →  222.00] Okay
+[ 222.00 →  225.00] Um
+[ 225.00 →  228.00] Okay
+[ 228.00 →  231.00] Okay
+[ 231.00 →  233.00] This input
+[ 233.00 →  236.00] That's ball reference, sure
+[ 236.00 →  239.00] Ping pong ball
+[ 244.00 →  246.00] Why the orange chat?
+[ 246.00 →  248.00] I think I'm orange
+[ 253.00 →  255.00] Maybe both?
+[ 258.00 →  261.00] Okay
+[ 261.00 →  264.00] Okay
+[ 264.00 →  273.00] Here's a bunch of them
+[ 273.00 →  275.00] I can't copy paste it
+[ 275.00 →  277.00] It won't even copy paste it
+[ 277.00 →  279.00] Okay, this is a lot of chats
+[ 279.00 →  281.00] But I think I just generated like
+[ 281.00 →  284.00] 400 gigs of shit in the last video
+[ 284.00 →  286.00] Okay, we need to roll games
+[ 286.00 →  287.00] Call of Duty is huge, right?
+[ 287.00 →  289.00] I just free like three terabytes
+[ 289.00 →  291.00] Yeah, 300 gigs now of a free space
+[ 291.00 →  292.00] Okay, some effects
+[ 292.00 →  294.00] I mean, I don't like those, but
+[ 294.00 →  295.00] This is awful
+[ 295.00 →  297.00] That's god awful
+[ 297.00 →  298.00] Yeah, this is garbage
+[ 298.00 →  301.00] Do I interrupt it and say that the models are shit?
+[ 301.00 →  303.00] Chat, any prop masters?
+[ 303.00 →  306.00] What makes all my dudes always so
+[ 306.00 →  308.00] Here's a blob for your leg
+[ 308.00 →  310.00] Here's a blob for your feet
+[ 310.00 →  312.00] Here's a blob for your head
+[ 312.00 →  314.00] Here's a blob for your shoulder
+[ 314.00 →  316.00] What is this shit?
+[ 316.00 →  318.00] The models are shit
+[ 318.00 →  320.00] Redo the athletes in blender
+[ 320.00 →  322.00] Fully made hyper realistic
+[ 322.00 →  324.00] Off of the references that I'm going to give you
+[ 324.00 →  326.00] Use my photos
+[ 326.00 →  328.00] I will actually model myself
+[ 328.00 →  330.00] To be the athlete
+[ 330.00 →  332.00] Okay, I will send you a video
+[ 332.00 →  334.00] Of a human, which is me
+[ 334.00 →  336.00] And I want you to look at me
+[ 336.00 →  338.00] And to put me into the game
+[ 338.00 →  340.00] Hyper realistic and swarm on it
+[ 340.00 →  342.00] It's a dark recording
+[ 342.00 →  344.00] It's better
+[ 344.00 →  346.00] It's better
+[ 346.00 →  347.60] You can find me at home
+[ 347.60 →  349.00] What makes all my dudes
+[ 349.00 →  351.00] Like me in the game?
+[ 351.00 →  352.00] Do I have to hear you?
+[ 352.00 →  358.00] No, I can't hear you
+[ 358.00 →  360.00] Can't hear you
+[ 360.00 →  362.00] Hey, why can't I get you?
+[ 362.00 →  364.00] Wait, do I?
+[ 364.00 →  366.00] Am I in the game?
+[ 366.00 →  367.00] Is this a home in the game?
+[ 367.00 →  368.00] I'm not in the game
+[ 368.00 →  369.00] It's a game
+[ 369.00 →  384.72] Okay, so my computer is, I can literally hear it scream by the way.
+[ 384.72 →  387.52] I think I'm gonna start giving it less prompts.
+[ 387.52 →  391.24] It's cooking like five years if that's at 10 time, the PC is screaming.
+[ 391.24 →  397.04] Make it in meshy as well, and let's compare the two models, the one from meshy and the
+[ 397.04 →  401.60] one from the blender ones that I told you to do already, swarm both, cook that, compare
+[ 401.60 →  402.60] it.
+[ 402.60 →  415.20] 11 labs, hyper fast, burst punchy crack, it's gonna be loud, I can always tell them.
+[ 415.20 →  417.72] I know what this is for, but it's even more of a clapper.
+[ 417.72 →  423.16] We want like a, like a, a hierarchy of, of possible hits, since there's any different types of
+[ 423.16 →  424.88] power hits, right?
+[ 424.88 →  431.36] A dampened small hit, a normal hit, a low, a big, a high, a smash, a super smash, a special
+[ 431.36 →  432.36] smash.
+[ 432.36 →  437.08] Like, we want all of it, sneaker landing.
+[ 437.08 →  438.08] That's fine, I guess.
+[ 438.08 →  439.08] A couple of mistakes.
+[ 439.08 →  443.76] Avoid making tool move by code and forcing the wrist to follow it, too complicated.
+[ 443.76 →  445.28] There's a, there's a word for this.
+[ 445.28 →  451.04] Like there has any words that condense dog shit, like, like don't do shit wrists.
+[ 451.04 →  455.92] Like, is it not, like a, a fan?
+[ 455.92 →  468.16] What the...
+[ 468.16 →  472.76] The smashes are a little bit too thumpy and not enough smacky.
+[ 472.76 →  474.24] I'm gonna give you some references.
+[ 474.24 →  481.00] I'll give you a video online about ping pong and you go ahead and analyze the smack.
+[ 481.08 →  485.88] The bings, the bongs, the pongs, and I want you to kind of recreate a digital version
+[ 485.88 →  488.88] of that.
+[ 488.88 →  493.40] Not bad.
+[ 493.40 →  497.88] Make it as close as you get to the reference, but still in a way that would be good in a
+[ 497.88 →  498.88] video game.
+[ 498.88 →  500.60] Let me get some crowd noises in there.
+[ 500.60 →  506.72] Like some cheers, some booze, some, some disappointments and the characters, maybe some, some groans
+[ 506.72 →  507.72] or the characters.
+[ 507.72 →  508.72] And swarm all that.
+[ 508.72 →  509.72] Okay.
+[ 509.72 →  511.32] And this is insane.
+[ 511.32 →  512.64] When did we get the game growing though?
+[ 512.64 →  518.08] I want you to make a chat that englobes all the chats that are, that are pong master
+[ 518.08 →  521.68] related with a, a kind of a commencement, like a, like a dashboard.
+[ 521.68 →  524.72] I think I know everybody's like doing their own thing and I can't keep picking up all of
+[ 524.72 →  525.72] it.
+[ 525.72 →  527.24] How close do we do to a fucking playable game now?
+[ 527.24 →  532.04] Open the game so I can play it.
+[ 532.04 →  537.08] This isn't bad.
+[ 537.08 →  540.68] The camera should be more warm.
+[ 540.68 →  543.48] Chad, look at my hands.
+[ 543.48 →  544.48] Warm.
+[ 544.48 →  545.48] Fuck.
+[ 545.48 →  546.48] Okay.
+[ 546.48 →  551.56] I will give you a walkthrough of what the problems are with the game and you can take
+[ 551.56 →  553.44] some notes and fix that shit.
+[ 553.44 →  555.32] But yeah, the arms are just co-populated.
+[ 555.32 →  557.20] The wrists are very weird.
+[ 557.20 →  559.04] I want to add a debug panel.
+[ 559.04 →  560.04] Okay.
+[ 560.04 →  562.52] That has a slider for the camera.
+[ 562.52 →  565.08] I want to add aiming to the game.
+[ 565.08 →  566.72] Remove the crowd.
+[ 566.72 →  570.88] Remove the barrier around the players and let's give it a ball color.
+[ 570.88 →  574.76] The ball has a, a white trail when going slow.
+[ 574.76 →  582.12] I mean, blue trail when going fast speed, purple for a smash and then like yellow for
+[ 582.12 →  583.72] a super smash.
+[ 583.72 →  584.72] Swarm all of that.
+[ 584.72 →  585.72] Swarm all of that.
+[ 585.72 →  591.08] I will make my own fucking, I will make my own, I don't know if I have to, but I am
+[ 591.08 →  592.84] the fucking ping pong master.
+[ 592.84 →  595.68] I will make my own shit.
+[ 595.68 →  598.12] Okay, good.
+[ 598.12 →  600.40] So this is the commander.
+[ 600.40 →  601.92] So why is it not above all of them?
+[ 601.92 →  603.08] I mean, does it not understand?
+[ 603.08 →  604.88] Like this needs to be above them.
+[ 604.88 →  605.88] Open dashboard.
+[ 605.88 →  606.88] Yeah.
+[ 606.88 →  607.88] This is shit.
+[ 607.88 →  613.48] When it comes down chat to the actual models or the, the visuals of the game, everything
+[ 613.48 →  614.48] graphics-wise it.
+[ 614.48 →  619.80] I need like a list of all the things that I can use to make what I wanted to look like
+[ 619.80 →  620.80] it.
+[ 620.80 →  621.80] Hold on.
+[ 621.80 →  622.80] Hold on.
+[ 622.80 →  623.80] Okay.
+[ 623.80 →  628.80] I mean, I don't like it.
+[ 628.80 →  647.40] Yeah, this, this, lighting, shadow of collection, reflections, bang, all this bullshit.
+[ 647.40 →  649.36] This will blow my PC up.
+[ 649.36 →  651.20] I'm not going to set all this in.
+[ 651.20 →  654.80] Do I send all this at once?
+[ 654.80 →  656.80] Bang.
+[ 656.80 →  660.80] Fuck off.
+[ 660.80 →  661.80] Okay.
+[ 661.80 →  662.80] Okay.
+[ 663.80 →  664.80] Okay.
+[ 664.80 →  665.80] Okay.
+[ 665.80 →  682.40] I'm going to take some more to the left chat.
+[ 682.40 →  683.40] This isn't Jibade.
+[ 683.40 →  684.96] I think it's looking getting better.
+[ 684.96 →  688.08] I just need some cool animations to make it more dynamic.
+[ 688.08 →  692.20] So I eat, but he's a slasher.
+[ 692.20 →  694.20] See that?
+[ 694.20 →  697.88] No, it's my time.
+[ 697.88 →  698.88] This is good.
+[ 698.88 →  701.88] This could be good.
+[ 701.88 →  707.28] Uh, manual aim.
+[ 707.28 →  708.28] Whoa.
+[ 709.28 →  710.28] Whoa.
+[ 710.28 →  713.28] What did you do?
+[ 713.28 →  725.84] I think that left click should be left side, left side hit.
+[ 725.84 →  730.16] You choose your hand and you choose right.
+[ 730.16 →  737.68] So if you're left handed, left click, forehand, right click, backhand.
+[ 737.68 →  739.28] The controls are going to change entirely.
+[ 739.28 →  741.64] We're going to keep it simple for now.
+[ 741.64 →  745.52] The personal choose, whether they're right handed or left handed.
+[ 745.52 →  752.60] If you're using alt, left click is a left handed for the smash.
+[ 752.60 →  757.16] Now the whole point of that mechanic is that if you're too close to the net, if you're
+[ 757.16 →  761.72] too low and you go for a smash, the ball hits the net.
+[ 761.72 →  767.52] We want the player to be only able to smash when the ball is going high enough and make
+[ 767.52 →  769.80] the aiming kind of free.
+[ 769.80 →  777.36] And I will give you mocap for the animations in a minute, but for now, work on that swarm
+[ 777.36 →  788.88] all of it and use screen space reflections, shadow maps, virtual shadow maps, skeletal
+[ 788.88 →  791.48] animation control rig full body.
+[ 791.48 →  799.60] Okay, with some particle system, GPU particles, soft particles, fractures, soft body, mindless
+[ 799.60 →  806.20] rendering, memory streaming, all of that super swarmed multiple agents.
+[ 806.20 →  807.20] Fuck it.
+[ 807.20 →  808.20] Send it.
+[ 808.20 →  809.20] Okay.
+[ 809.20 →  810.20] Now for mocap.
+[ 810.20 →  811.20] Yeah.
+[ 811.20 →  812.20] I'm not.
+[ 812.20 →  813.20] Do I have to wear this suit?
+[ 813.20 →  814.20] No.
+[ 814.20 →  815.20] I don't think I'm sure where this suit.
+[ 815.20 →  816.20] Which I didn't show off.
+[ 816.20 →  817.20] I didn't even go too far.
+[ 817.20 →  820.20] Guys, this is going to be like a fucking paid money will be skipped.
+[ 820.20 →  827.20] This is fucking awful.
+[ 827.20 →  844.48] Yeah, this is really tight.
+[ 844.48 →  846.92] What the fuck?
+[ 846.92 →  848.64] I can't breathe.
+[ 848.64 →  850.96] Am I wearing the wrong way?
+[ 850.96 →  852.52] Chasing's good.
+[ 852.52 →  853.52] What?
+[ 853.52 →  854.52] What is it?
+[ 854.52 →  856.52] The fuck is...
+[ 856.52 →  857.52] Bro.
+[ 857.52 →  859.52] It's not even my cocker.
+[ 859.52 →  860.52] It's like fake.
+[ 860.52 →  861.52] Ahh.
+[ 861.52 →  865.52] I think this will get in my arm doing this shit.
+[ 865.52 →  873.92] Yo, Victor, can you come up and help me?
+[ 873.92 →  875.88] I can't zip it.
+[ 875.88 →  879.48] I can't zip it.
+[ 879.48 →  880.68] I can't zip it.
+[ 880.68 →  885.48] Well, I have the dots as well, but they're long to make notes.
+[ 885.48 →  890.20] I'm currently wearing a mocap like suit and I have the stickers with the dots.
+[ 890.20 →  891.20] I don't know where to put them.
+[ 891.20 →  897.28] Can you show me an example of a professional using a mocap suit with the dot stickers so
+[ 897.28 →  899.48] I can know where to put them?
+[ 899.48 →  903.44] I can't fucking zip this thing.
+[ 903.44 →  906.12] Dude, it cannot be this hard to get mocap.
+[ 906.12 →  907.12] Bro.
+[ 907.12 →  909.28] What the fuck am I watching?
+[ 909.28 →  910.92] Buddy, I'm not a pro.
+[ 910.92 →  912.80] It's like some scuffed shit.
+[ 912.80 →  914.12] I'm using stickers.
+[ 914.12 →  918.32] Just give me a simplified thing.
+[ 918.32 →  919.32] Okay.
+[ 919.32 →  920.32] 12 stickers.
+[ 920.32 →  921.32] Okay.
+[ 921.32 →  925.76] Can you just show me a picture, please?
+[ 925.76 →  927.16] In front.
+[ 927.16 →  929.16] Like that?
+[ 929.16 →  931.40] What about the fingers?
+[ 931.40 →  932.40] Any fingers?
+[ 932.40 →  935.00] I think I should put some one on the hand.
+[ 935.00 →  936.00] All right.
+[ 936.00 →  937.00] Just give me some Google shit.
+[ 937.00 →  939.00] I don't give a fuck anymore.
+[ 939.00 →  940.00] Motion capture.
+[ 940.00 →  941.00] Wait, you're right.
+[ 941.00 →  942.08] Actually, they don't even use that much.
+[ 942.08 →  943.72] So chat no fingers with me.
+[ 943.72 →  946.52] Look, look, these are the hands of the third video.
+[ 946.52 →  953.80] One, two, that's me.
+[ 953.80 →  957.60] This man has the best job in the world as he is a mocap.
+[ 957.60 →  958.60] Okay, fair enough.
+[ 958.60 →  959.60] What's that stickers?
+[ 959.60 →  960.60] But it's all I got right now.
+[ 960.60 →  961.60] So I mean, fuck it.
+[ 961.60 →  962.60] Guys, is that good?
+[ 962.60 →  963.60] There's no cocka.
+[ 963.60 →  966.80] Guys, guys, guys, guys, there's no cocka.
+[ 966.80 →  968.68] It's just because it's just the pants.
+[ 968.68 →  971.12] Look, is that bad?
+[ 971.12 →  972.12] Okay.
+[ 972.12 →  978.84] Bang, wrists, and maybe, look at this.
+[ 978.84 →  979.84] That's good.
+[ 979.84 →  980.84] Yo, it's sticking off.
+[ 980.84 →  981.84] Digis.
+[ 981.84 →  982.84] Hold it.
+[ 982.84 →  983.84] Hold it.
+[ 983.84 →  984.84] Knees.
+[ 984.84 →  985.84] Yeah, it's falling apart.
+[ 985.84 →  987.44] Yo, we might need to take those.
+[ 987.44 →  988.44] Okay.
+[ 988.44 →  989.44] Chat.
+[ 989.44 →  990.44] That seems to be a decent note.
+[ 990.52 →  992.88] Okay, well, I have to do the motions quickly.
+[ 992.88 →  994.48] The stickers are falling apart.
+[ 994.48 →  995.48] Act normal.
+[ 995.48 →  996.80] Okay, I'm going to hit record.
+[ 996.80 →  997.80] Hold on.
+[ 997.80 →  999.56] I should have a paddle, right?
+[ 999.56 → 1001.72] Chat, what about you, this brush?
+[1001.72 → 1003.72] Chat, no?
+[1003.72 → 1005.36] Okay, AI.
+[1005.36 → 1006.56] This is me.
+[1006.56 → 1008.84] I'm going to be the character.
+[1008.84 → 1015.64] I'm going to say motions, and those are the motions that I'm doing next.
+[1015.64 → 1021.16] It's just walking.
+[1021.16 → 1027.68] That's terrible, that's terrible, that looks terrible.
+[1027.68 → 1036.56] Okay, redo, redo that, redo that, redo that, let's do walking.
+[1036.56 → 1043.00] Okay, running.
+[1043.00 → 1054.36] Okay, but since it's a ping pong game, let's do normal stance.
+[1054.36 → 1056.28] This is my racket, fuck.
+[1056.28 → 1059.88] Okay, this is my paddle.
+[1059.88 → 1065.32] This, the pink thing is my paddle, okay?
+[1065.32 → 1069.80] Okay, now I'm moving.
+[1070.80 → 1077.76] Now I'm going to move, like I'm moving in the game.
+[1077.76 → 1081.56] Side, the back, front, okay?
+[1081.56 → 1084.68] Then forward, okay?
+[1084.68 → 1086.88] Back, okay.
+[1086.88 → 1087.88] Okay.
+[1087.88 → 1088.88] Okay.
+[1088.88 → 1096.76] I'm, I'm, I'm, I'm, I'm, I'm, I'm, I'm, I'm, I'm, I'm, I'm, I'm, I'm, I'm, I'm, I'm, I'm,
+[1096.76 → 1097.76] I'm.
+[1097.76 → 1100.68] It's got a guitar job.
+[1100.68 → 1101.68] Okay.
+[1101.68 → 1105.64] Now we're going to do the motions of the paddle.
+[1105.64 → 1107.64] Okay?
+[1107.64 → 1112.14] Well I need two other.
+[1112.14 → 1113.44] No.
+[1113.44 → 1114.58] Okay.
+[1114.58 → 1120.72] These are going to be very wild.
+[1120.72 → 1122.62] Okay?
+[1122.62 → 1124.66] I'll show off.
+[1124.66 → 1127.06] It wasn't bush up the game.
+[1127.06 → 1136.14] Now we're going to do a normal hit, normal hit.
+[1136.14 → 1154.58] Normal hit, normal hit, normal hit, normal hit, backhand, backhand, okay, backhand.
+[1154.58 → 1170.66] Now we're going to do the slice. Now we're going to backhand slice. Okay, now we're going to do the forward smash.
+[1170.66 → 1183.66] No, no, let's take it more than anything. Okay, now hold on. Now it's falling apart. Hold it.
+[1183.66 → 1195.66] Let's do smash. Okay, backhand smash.
+[1195.66 → 1205.66] Now we're going to do the super smash. Does it need more anime style? Super smash. Ready?
+[1205.66 → 1215.66] Ready? Okay, now we're going to do the super cut, backhand. Ready?
+[1216.66 → 1225.66] Okay, now we're going to do the super special. Ready?
+[1225.66 → 1241.66] Okay, now don't do that. Don't do that. Okay, now we're going to do the smaller hits, small hit.
+[1241.66 → 1260.66] The smaller backhand. Okay, now we're going to do the serves. Serves are going to go in distance, right?
+[1260.66 → 1288.66] So, or, or. Okay, now we're going to do this. Okay, these are the serves.
+[1288.66 → 1306.66] Then I want a cool animation. Let's say you want around a floor shiny move. This, this, or.
+[1306.66 → 1321.66] Okay, got it? Okay. If the ball is high, I want to be able to do something cool like this, like a, like a, a down smash like this.
+[1322.66 → 1331.66] Okay, more. Finish.
+[1336.66 → 1341.66] Okay, breathe.
+[1352.66 → 1361.66] Okay, I was going to put it on for good. Where did the animations at? What did I say I was going to put it in here?
+[1361.66 → 1376.66] Okay, I've recorded the animations. I will send the animations to the animated in here. Put all of those in and I want you to come up with missing animations that you want me to do for the children needs to have.
+[1376.66 → 1385.66] Whether it's walking back, sideways, we've all emotions in. I want to see if we can get a fully working model in blender. Also do all this in blender so it looks good.
+[1386.66 → 1395.66] Okay, I'm an avid player and buyer of Pongmaster waiting for a fucking update and it ain't doing shit.
+[1395.66 → 1412.66] I mean, I guess it's almost, okay, who's looking? Match, CPU helper, joint articulation. Okay, good. It's doing my mobile cap shit. I need a demo.
+[1412.66 → 1418.66] What if I paste the big ass thing into this? And I tell them, you know, tell the visual guys to fucking do all that.
+[1418.66 → 1419.66] Fuck it.
+[1419.66 → 1424.66] Check. Guys, is this going to kill my PC? Just be honest. Yes. I fuck it.
+[1424.66 → 1432.66] Where's my playable version? The window is demo. Wait, hold on. This is kind of nice though. The pedal's better.
+[1432.66 → 1449.66] Okay, chat. What if when you do a good hit that's on time? It builds old and you're older than you're super smash.
+[1450.66 → 1454.66] Okay, hold on.
+[1454.66 → 1462.66] It seems fun. I don't give a fuck. I don't give a fuck. The game is fun. I'm enjoying my game.
+[1462.66 → 1474.66] Channeling is using my animations to get over it. Yeah, I'm sort of like, uh-oh. I'll put the garage game. Okay, hold on.
+[1475.66 → 1481.66] Well, that's better. Chad, did you not say I was just going to make a little bit? I think I'm cooking too many things at the same time.
+[1481.66 → 1487.66] Just look at this. For the pedal, it's been doing for like an hour. Look at this. It's been doing for an hour.
+[1487.66 → 1494.66] For some fucking paddles. Oh my god. When my usage is gone, what?
+[1495.66 → 1499.66] Was it like 30% of my usage for the whole week in like an hour and a half?
+[1499.66 → 1504.66] So yeah, I have credits. I mean, I have credits to fill the gap. I mean, it's a lot of work done.
+[1504.66 → 1511.66] Every triangle on both paddles matched the authored blender model. The UVs intended frames preserve all triangles.
+[1511.66 → 1517.66] They add 67 verticals and texture streams seems. I don't know what that is. I honestly, I don't need to know.
+[1517.66 → 1522.66] What was to make it a simple game? Because every time I cook mechanics, it's bad.
+[1522.66 → 1530.66] So just work our way up. But also with this new motion skeletal shit, it should be good.
+[1530.66 → 1534.66] Chad, I kind of like that though. If anything, it's like a different scenery every time.
+[1534.66 → 1536.66] I don't mind, I don't mind it. It's just kind of cool.
+[1536.66 → 1540.66] Hey, if he wants to hallucinate some scenarios and fuck it, I'll take it. I mean it.
+[1540.66 → 1544.66] That's cool shit. I mean it. Chad, that is cool shit.
+[1544.66 → 1550.66] Look at that. Okay, hold on. Oh my God, it's cooking harder.

@@ -1,0 +1,32 @@
+[   0.00 →    2.70] Uh, I need to get a broom to make.
+[   2.70 →    6.80] In this video, I will be doing all the motions that all the characters will be doing.
+[   6.80 →    8.40] Let's start with the normal stuff.
+[   8.40 →    9.40] This is walking.
+[  11.80 →   12.80] Now this is running.
+[  15.30 →   16.30] This is jumping.
+[  17.10 →   18.60] This is the act of blocking.
+[  20.30 →   22.30] This is walking while walking.
+[  24.80 →   27.30] This is pulling the shield in and going to handle.
+[  29.10 →   29.90] This is kicking.
+[  31.00 →   32.00] Blocking to hitting.
+[  33.00 →   34.00] Now this is slashing.
+[  34.70 →   35.70] Now this is stabbing.
+[  36.50 →   37.70] This is world-bending.
+[  38.80 →   39.70] Default stance.
+[  40.20 →   41.20] This walking with the blade.
+[  42.30 →   43.80] Two hand slash.
+[  44.40 →   45.40] Two hand stab.
+[  45.90 →   47.20] Two hand overhead.
+[  48.30 →   49.40] This is a sheathing disorder.
+[  50.80 →   52.00] Now this unshealing blade.
+[  53.00 →   55.90] If the combat is a win, I want the major to do this.
+[  56.90 →   58.40] She falling backwards.
+[  59.30 →   60.10] Falling forward.
+[  61.20 →   61.90] Getting struck.
+[  63.10 →   63.60] From the back.
+[  64.30 →   64.80] From the front.
+[  65.40 →   67.20] If HP, animation walking.
+[  69.80 →   71.00] Yeah, that's it.
+[  72.20 →   73.00] Okay, ready to go.
+[  85.10 →   86.80] Not, not bad.
+[  88.40 →  107.20] Oh, damn, damn, damn, holy, holy down here.
