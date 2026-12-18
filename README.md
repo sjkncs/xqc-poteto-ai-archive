@@ -51,6 +51,7 @@
 │  └─ zaozao/                62 张 4×4 截图联系表（每 30 秒一帧）
 ├─ data/                     118 集目录、80 条 AI 命中、catalog.csv、stats.json
 ├─ assets/                   A4 速查表 PDF + 预览图
+├─ research/gpt-6.3-astra/   GPT-6.3 Astra 能力拆解（2026-12-18 新增）
 └─ tools/                    下载 / 转写 / 抽帧 / 生成脚本
 ```
 
@@ -77,6 +78,15 @@
 **反例**：183 个 `setTimeout` 被注释「合法化」；5 个 Claude 标签页当 5 个部门互相删村庄；「最小最安全的修改」教 AI 贴创可贴。
 
 详细出处与时间戳：见 [docs/00_总纲_AI协作方法论_20261217.md](docs/00_总纲_AI协作方法论_20261217.md)。
+
+## 延伸研究：GPT-6.3 Astra 能力拆解（2026-12-18）
+
+| 内容 | 位置 |
+| --- | --- |
+| 骰子 / 高楼楼层 / 风机定位 / 手机密码 / 马赛克 / 轮盘 / 微表情 7 条视频的推理拆解 | [research/gpt-6.3-astra/README.md](research/gpt-6.3-astra/README.md) |
+| 7 条逐句字幕 + 49 张 1fps 联系表 | `research/gpt-6.3-astra/transcripts/`、`screenshots/` |
+
+> 结论：原生音视频 + 写代码/联网工具 + 大量候选自校验（best-of-N）；**不是 RSI**，swarm 只是放大器；很多「恐怖」来自口径与筛选。
 
 ## 来源
 
