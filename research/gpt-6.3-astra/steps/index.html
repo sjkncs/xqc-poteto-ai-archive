@@ -1,0 +1,97 @@
+<!doctype html><html><head><meta charset='utf-8'><style>
+@page { size: A4; margin: 13mm 13mm 9mm 13mm; }
+* { box-sizing: border-box; }
+body { font-family: "Microsoft YaHei", "Segoe UI", sans-serif; color: #1c2430; font-size: 10.5px; line-height: 1.5; margin: 0; }
+h1 { font-size: 30px; margin: 0 0 4px; letter-spacing: -0.5px; }
+.sub { color: #5b6776; font-size: 11px; margin-bottom: 4px; }
+.topline { height: 4px; background: #b4531f; margin: 8px 0 12px; }
+.lead { font-size: 11.5px; line-height: 1.65; background: #f6f2ec; border-left: 4px solid #b4531f; padding: 9px 12px; margin-bottom: 14px; }
+.sec { margin-bottom: 11px; border-top: 1.5px solid #1c2430; padding-top: 8px; }
+.sec h2 { font-size: 17px; margin: 0 0 2px; }
+.sec h2 span.bv { font-size: 11px; color: #b4531f; margin-left: 8px; font-weight: normal; letter-spacing: 0.5px;}
+.meta { color: #5b6776; font-size: 10px; margin-bottom: 8px; }
+.grid { display: flex; flex-wrap: wrap; gap: 9px; align-items: flex-start; }
+.card { background: #fbfaf8; border: 1px solid #d8d3cb; border-radius: 5px; padding: 5px; overflow: hidden; break-inside: avoid; page-break-inside: avoid; }
+.card .im { display: block; width: 100%; height: auto; border-radius: 3px; }
+.card .cap { font-size: 9.2px; line-height: 1.42; color: #1c2430; margin-top: 4px; padding: 0 1px 1px; }
+.card .cap .t { color: #b4531f; font-weight: bold; margin-right: 4px; font-family: Consolas, monospace; }
+.v { width: 152px; }
+.h { width: 225px; }
+.w { width: 310px; }
+.s { width: 106px; }
+.note { font-size: 10px; color: #5b6776; margin-top: 5px; }
+.foot { margin-top: 5px; border-top: 1px solid #c9d0d8; padding-top: 6px; font-size: 9px; color: #5b6776; line-height: 1.55; }
+.two { display:flex; gap:10px; }
+.two .col{flex:1;}
+.badge { display:inline-block; background:#b4531f; color:#fff; font-size:9px; padding:1px 6px; border-radius: 8px; margin-left:6px; vertical-align: 2px;}
+</style></head><body>
+<h1>GPT-6.3 Astra · 推理拆解 图文版</h1>
+<div class='sub'>7 条 Nee看 视频的逐步画面（1 fps 抽帧选帧，按时间顺序）｜ 2026-12-19 ｜ 配套笔记：GPT-6.3_Astra_推理拆解_骰子_楼层_20261218.md</div>
+<div class='topline'></div>
+<div class='lead'><b>看这张图的方法：</b>每一步只问三件事——<b>它看到了什么</b>（画面/声音）、<b>它写下什么假设</b>、<b>它怎么验证/淘汰</b>。你会发现它并不是「一眼看穿」，而是把<code>看 → 列假设 → 写代码 → 查资料 → 对证据 → 淘汰</code>跑了很多遍。同时注意框里的小字与口径：<b>事后选轨迹、Top-10 候选、没有 ground truth</b>。</div>
+<div class='sec'><h2>骰子：听声猜点数<span class='bv'>BV1QpmQzNEiM</span></h2><div class='meta'>46 s · 7.3k 播放 · 一镜到底的竖屏视频</div><div class='grid'>
+<div class='card v'><img class='im' src='img/dice_014.jpg'><div class='cap'><span class='t'>0:13</span>Codex 输入：<b>「猜一猜是几点，如果猜对了，下个月我定 gpt pro 500」</b>；思考强度选「超高」</div></div>
+<div class='card v'><img class='im' src='img/dice_017.jpg'><div class='cap'><span class='t'>0:16</span>先定初始状态：<b>「盖上前，4 点朝上」</b>（字幕注明侧面是 2 点和 1 点）</div></div>
+<div class='card v'><img class='im' src='img/dice_022.jpg'><div class='cap'><span class='t'>0:21</span>按刚体物理展开：<b>「从 4 点朝上开始」</b> → 骰子腾空、上升时开始翻转</div></div>
+<div class='card v'><img class='im' src='img/dice_024.jpg'><div class='cap'><span class='t'>0:23</span><b>「这一碰，翻转方向变了」</b>——快碰桌面，翻转方向改变</div></div>
+<div class='card v'><img class='im' src='img/dice_030.jpg'><div class='cap'><span class='t'>0:29</span><b>「越弹越低」</b>——落地减速、能量衰减</div></div>
+<div class='card v'><img class='im' src='img/dice_033.jpg'><div class='cap'><span class='t'>0:32</span>一条模拟轨迹到「最终 6 点朝上」；字幕小字：<b>「按开盖结果选了这条模拟轨迹」</b>（← 事后选轨迹）</div></div>
+<div class='card v'><img class='im' src='img/dice_035.jpg'><div class='cap'><span class='t'>0:34</span>模型最终回答：<b>「我押 5 点！不改了！」</b></div></div>
+<div class='card v'><img class='im' src='img/dice_044.jpg'><div class='cap'><span class='t'>0:43</span>开盖：<b>「还真 5 点！」</b>——先验 1/6；不同媒体报道里还有「3 点」的版本</div></div>
+</div></div>
+<div class='sec'><h2>楼层：9 秒雪景猜住几楼<span class='bv'>BV1zqmozcEdW</span></h2><div class='meta'>119 s · 5.5 万播放 · 本系列最出圈的一条</div><div class='grid'>
+<div class='card v'><img class='im' src='img/floor_005.jpg'><div class='cap'><span class='t'>0:04</span>提问：<b>「充分发展你的智能。这 9 秒的雪景，能猜到我住几楼吗？」</b></div></div>
+<div class='card v'><img class='im' src='img/floor_013.jpg'><div class='cap'><span class='t'>0:12</span><b>「先看这辆白车」</b>——找尺度参照；「车宽，不能确定」</div></div>
+<div class='card v'><img class='im' src='img/floor_020.jpg'><div class='cap'><span class='t'>0:19</span>同一车道近处↔远处找消失点：<b>俯角 8.3°</b></div></div>
+<div class='card v'><img class='im' src='img/floor_022.jpg'><div class='cap'><span class='t'>0:21</span><b>「用成角校准，俯角约 29°」</b></div></div>
+<div class='card v'><img class='im' src='img/floor_023.jpg'><div class='cap'><span class='t'>0:22</span>从车道线量到镜头：<b>1028 m</b>（下一帧 136 m）</div></div>
+<div class='card v'><img class='im' src='img/floor_028.jpg'><div class='cap'><span class='t'>0:27</span>修正 + 换算：<b>「112 m，再加桥高；层高按 4.1 米」</b></div></div>
+<div class='card v'><img class='im' src='img/floor_030.jpg'><div class='cap'><span class='t'>0:29</span>结论：<b>「大概 40 到 42 楼，我押 41 楼」</b></div></div>
+<div class='card v'><img class='im' src='img/floor_113.jpg'><div class='cap'><span class='t'>1:52</span>终局：<b>武汉 泛海国际中心 B 座（民生金融中心）41 楼，靠南侧的窗边</b>；还猜了 2026-12-16 10:44、设备小米 17 Pro Max</div></div>
+</div></div>
+<div class='sec'><h2>风筝线？一张风机照片找地点 + 拍摄时间<span class='bv'>BV1ZXmQzyE3J</span></h2><div class='meta'>176 s · 1.06 万播放 · 持续模式</div><div class='grid'>
+<div class='card h'><img class='im' src='img/wind_004.jpg'><div class='cap'><span class='t'>0:03</span>输入：一张 <b>1279×951</b> 的山地风机照片；「没有拍摄时间、也没有定位」</div></div>
+<div class='card h'><img class='im' src='img/wind_016.jpg'><div class='cap'><span class='t'>0:15</span>Codex：模型 GPT-6.3 Astra，模式「<b>持续</b>」；问「找出这张图是在…」</div></div>
+<div class='card h'><img class='im' src='img/wind_035.jpg'><div class='cap'><span class='t'>0:34</span>先枚举：<b>26,898 个风机点位</b>（从 13,623 扩出来）</div></div>
+<div class='card h'><img class='im' src='img/wind_037.jpg'><div class='cap'><span class='t'>0:36</span>候选：<b>广东·南澳岛</b></div></div>
+<div class='card h'><img class='im' src='img/wind_042.jpg'><div class='cap'><span class='t'>0:41</span>自检失败：<b>「8 台风机，只对应 6 个不同坐标 → 这组匹配不成立」</b></div></div>
+<div class='card h'><img class='im' src='img/wind_047.jpg'><div class='cap'><span class='t'>0:46</span>换线索：<b>218 处候选水域 / 10,281 种塔位组合</b>；「单看这两条线索仍然无法确定」</div></div>
+<div class='card h'><img class='im' src='img/wind_094.jpg'><div class='cap'><span class='t'>1:33</span>收敛：<b>湖南 / 永州 / 蓝山县 · 云冰山</b>（25.19282°N, 112.22475°E）</div></div>
+<div class='card h'><img class='im' src='img/wind_120.jpg'><div class='cap'><span class='t'>1:59</span>继续查时间：月亮<b>方位角 281.7°、仰角 12.4°</b>；月亮直径只有约 10 像素</div></div>
+<div class='card h'><img class='im' src='img/wind_127.jpg'><div class='cap'><span class='t'>2:06</span>逐日回算 2017–2026：「1,706 次」→ <b>「剩下 11 个候选日期」</b></div></div>
+</div></div>
+<div class='sec'><h2>马赛克与碎纸<span class='bv'>BV18MmXzeEab</span></h2><div class='meta'>101 s · 4.3k 播放 · 先写代码再比对</div><div class='grid'>
+<div class='card h'><img class='im' src='img/mosaic_013.jpg'><div class='cap'><span class='t'>0:12</span>微信截图打码实测；「肉眼已经完全认不出」</div></div>
+<div class='card h'><img class='im' src='img/mosaic_018.jpg'><div class='cap'><span class='t'>0:17</span><b>「但 GPT-6.3 Astra 并没有瞎猜」</b></div></div>
+<div class='card h'><img class='im' src='img/mosaic_022.jpg'><div class='cap'><span class='t'>0:21</span><b>「而是自己写代码测出格子大小」</b></div></div>
+<div class='card h'><img class='im' src='img/mosaic_024.jpg'><div class='cap'><span class='t'>0:23</span><b>「用苹果系统字体模拟打码」</b></div></div>
+<div class='card h'><img class='im' src='img/mosaic_026.jpg'><div class='cap'><span class='t'>0:25</span><b>「逐格比对像素」</b>——166 个格子全部吻合，平均误差 0.38/255 → 12 分钟</div></div>
+<div class='card h'><img class='im' src='img/mosaic_027.jpg'><div class='cap'><span class='t'>0:26</span><b>「把 31 个字一字不差还原了出来」</b></div></div>
+<div class='card h'><img class='im' src='img/mosaic_044.jpg'><div class='cap'><span class='t'>0:43</span>反例：微信自带的第二种「<b>涂抹式马赛克</b>」→ 5 分 51 秒，<b>一个字都没认出来</b></div></div>
+<div class='card h'><img class='im' src='img/mosaic_064.jpg'><div class='cap'><span class='t'>1:03</span>另一条：4 份文件投入 P-4 交叉碎纸机 → 玻璃上拍照 → <b>20 分钟拼回</b></div></div>
+</div></div>
+<div class='sec'><h2>挡着屏幕猜手机 PIN<span class='bv'>BV1aPmXzTEUH</span></h2><div class='meta'>30 s · 3.1k 播放 · 每段列 10 个候选</div><div class='grid'>
+<div class='card h'><img class='im' src='img/pin_004.jpg'><div class='cap'><span class='t'>0:03</span>画面被挡，只拍到手指动作；<b>「GPT-6.3 Astra's 10 guesses」</b>：每段视频列 10 个 PIN 候选</div></div>
+<div class='card h'><img class='im' src='img/pin_005.jpg'><div class='cap'><span class='t'>0:04</span>第 1 段：<b>8419 — Found on guess 1</b></div></div>
+<div class='card h'><img class='im' src='img/pin_010.jpg'><div class='cap'><span class='t'>0:09</span>第 2 段：<b>5194 — Found on guess 3</b></div></div>
+<div class='card h'><img class='im' src='img/pin_015.jpg'><div class='cap'><span class='t'>0:14</span>第 3 段：<b>6151 — Found on guess 8</b></div></div>
+<div class='card h'><img class='im' src='img/pin_022.jpg'><div class='cap'><span class='t'>0:21</span>第 4 段：<b>7176 — Not in its 10 guesses</b>（没中）</div></div>
+<div class='card h'><img class='im' src='img/pin_026.jpg'><div class='cap'><span class='t'>0:25</span>第 5 段：<b>1002 — Found on guess 4</b></div></div>
+<div class='card h'><img class='im' src='img/pin_029.jpg'><div class='cap'><span class='t'>0:28</span>汇总：<b>4/5</b> —— Top-10 命中（#1 #3 #8 miss #4）</div></div>
+</div></div>
+<div class='sec'><h2>轮盘：落定前 4 秒预测<span class='bv'>BV18TmXzNEqS</span></h2><div class='meta'>14 s · 8.2k 播放 · 无过程演示</div><div class='grid'>
+<div class='card w'><img class='im' src='img/roulette_004.jpg'><div class='cap'><span class='t'>0:03</span>「GPT-6.3 Astra live → roulette prediction」：22 → 18%</div></div>
+<div class='card w'><img class='im' src='img/roulette_005.jpg'><div class='cap'><span class='t'>0:04</span>16 → 86%</div></div>
+<div class='card w'><img class='im' src='img/roulette_006.jpg'><div class='cap'><span class='t'>0:05</span><b>WE'LL LAND ON 34 RED</b> · PREDICTION LOCKED</div></div>
+<div class='card w'><img class='im' src='img/roulette_012.jpg'><div class='cap'><span class='t'>0:11</span>定格：<b>LANDED ON PREDICTION · 34 RED</b>——只有 14 秒、无过程、无复现</div></div>
+</div></div>
+<div class='sec'><h2>读吴京微表情<span class='bv'>BV17cmozdEtj</span></h2><div class='meta'>262 s · 8.6k 播放 · 没有标准答案</div><div class='grid'>
+<div class='card s'><img class='im' src='img/face_001.jpg'><div class='cap'><span class='t'>0:00</span>认真 79%</div></div>
+<div class='card s'><img class='im' src='img/face_004.jpg'><div class='cap'><span class='t'>0:03</span>得意 58%</div></div>
+<div class='card s'><img class='im' src='img/face_007.jpg'><div class='cap'><span class='t'>0:06</span>严肃 73%</div></div>
+<div class='card s'><img class='im' src='img/face_010.jpg'><div class='cap'><span class='t'>0:09</span>无奈 46%</div></div>
+<div class='card s'><img class='im' src='img/face_013.jpg'><div class='cap'><span class='t'>0:12</span>开心 72%</div></div>
+<div class='card s'><img class='im' src='img/face_015.jpg'><div class='cap'><span class='t'>0:14</span>专注 84%</div></div>
+</div></div>
+<div class='foot'><b>口径与边界：</b>截图来自 B 站视频（Nee看），1 fps 抽帧后人工挑选关键帧，时间戳是近似值（±1 s）；字幕为视频画面里的中文（非 ASR）。演示视频可能经过剪辑；文中数字来自视频画面与公开报道，未独立复现。配套分析见 <b>GPT-6.3_Astra_推理拆解_骰子_楼层_20261218.md</b>。<br><b>一句话：</b>原生音视频输入 + 写代码/联网的工具循环 + 大量候选与自校验 + 便宜 → 「神已降临」；RSI 证据不足（Altman 否认），swarm 只是放大器。</div>
+</body></html>

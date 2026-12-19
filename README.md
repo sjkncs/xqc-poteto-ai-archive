@@ -85,6 +85,8 @@
 | --- | --- |
 | 骰子 / 高楼楼层 / 风机定位 / 手机密码 / 马赛克 / 轮盘 / 微表情 7 条视频的推理拆解 | [research/gpt-6.3-astra/README.md](research/gpt-6.3-astra/README.md) |
 | 7 条逐句字幕 + 49 张 1fps 联系表 | `research/gpt-6.3-astra/transcripts/`、`screenshots/` |
+| 图文版拆解（4 页 PDF，59 张关键帧） | [research/gpt-6.3-astra/steps/](research/gpt-6.3-astra/steps/) |
+| **男生写提示词像 xQc 的正确方式**（14 行对照表，玩梗） | [research/xqc-prompt-parody/README.md](research/xqc-prompt-parody/README.md) |
 
 > 结论：原生音视频 + 写代码/联网工具 + 大量候选自校验（best-of-N）；**不是 RSI**，swarm 只是放大器；很多「恐怖」来自口径与筛选。
 
